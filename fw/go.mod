@@ -2,11 +2,11 @@ module github.com/burgrp/hw-fan-switch/fw
 
 go 1.25.2
 
-require github.com/burgrp/bleriot/lib v1.11.0
+require github.com/burgrp/bleriot/lib v1.14.1
 
 require (
 	github.com/burgrp/tinygo-drivers/bb/spi v1.0.0 // indirect
-	github.com/burgrp/tinygo-drivers/pan211x v1.0.0 // indirect
+	github.com/burgrp/tinygo-drivers/pan211x v1.0.2 // indirect
 )
 
 require (
